@@ -1,11 +1,12 @@
-# Gestion de notes
+# Gestion de notes en Java
 
 ## Contexte
-Projet réalisé pour le TP CN3 « Utiliser GitHub pour gérer et suivre un projet ».
+Projet réalisé dans le cadre d'un TP pour apprendre à suivre
+le développement d'un programme avec Git et GitHub.
 
 ## Objectifs
-- Gérer ses notes et calculer sa moyenne.
-- Suivre le développement du projet avec Git et GitHub.
+- Gérer des notes et calculer une moyenne pondérée
+- Conserver l'historique du travail avec des commits
 
 ## Fonctionnalités réalisées
 - Ajouter une note (matière, note sur 20, coefficient)
@@ -14,15 +15,9 @@ Projet réalisé pour le TP CN3 « Utiliser GitHub pour gérer et suivre un proj
 - Supprimer une note
 - Contrôler les saisies numériques
 
-Les notes ne sont pas conservées après la fermeture du programme.
-
 ## Technologies utilisées
-Java (JDK 17 ou plus récent), Git, GitHub Desktop.
+Java (JDK 26), Apache NetBeans 31, Git, GitHub Desktop
 
-## Exécution
-Depuis le dossier du projet :
-
-```
-javac -encoding UTF-8 -d out src/*.java
-java -cp out Main
-```
+## Lancer le programme
+Le code de la version finale est dans final/final/src.
+La classe principale est Main.java.

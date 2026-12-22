@@ -1,0 +1,8 @@
+# Fichiers compilés
+*.class
+out/
+
+# Archives et journaux
+*.jar
+*.log
+hs_err_pid*
